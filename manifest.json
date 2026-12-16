@@ -1,0 +1,10 @@
+{
+  "name": "FirstAid Salone",
+  "short_name": "FirstAid SL",
+  "description": "First-aid steps in English and Krio for Sierra Leone. Works offline.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#D7263D",
+  "icons": [{ "src": "images/logo-mark.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
