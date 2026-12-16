@@ -80,9 +80,10 @@ A quick checklist for the marker, showing where each requirement of the DCOMP 20
 15. [Roadmap](#15-roadmap)
 16. [Credits and sources](#16-credits-and-sources)
 17. [Team](#17-team)
-18. [FAQ](#18-faq)
-19. [Changelog](#19-changelog)
-20. [License](#20-license)
+18. [Acknowledgements](#18-acknowledgements)
+19. [FAQ](#19-faq)
+20. [Changelog](#20-changelog)
+21. [License](#21-license)
 
 ---
 
@@ -336,6 +337,22 @@ Every release is tested in a real browser engine on **desktop (1366 × 850)** an
 
 ## 17. Team
 
+<table>
+  <tr>
+    <td align="center" width="220">
+      <img src="images/team-alusine.jpg" alt="Alusine Fofanah" width="160" style="border-radius:50%"><br>
+      <b>Alusine Fofanah</b><br>
+      <sub>UI/UX Designer &amp; Front-end Developer</sub><br>
+      <a href="https://github.com/34-fofanah">@34-fofanah</a>
+    </td>
+    <td align="center" width="220">
+      <b>Henry Melvin Manning</b><br>
+      <sub>Research, Content &amp; Testing</sub><br>
+      <a href="https://github.com/dchief229-creator">@dchief229-creator</a>
+    </td>
+  </tr>
+</table>
+
 | Member | Role | Main contributions |
 |---|---|---|
 | **Alusine Fofanah** | UI/UX Designer & Front-end Developer | Concept, logo and brand, illustrations, page design, HTML/CSS/JavaScript, offline mode, deployment |
@@ -345,7 +362,13 @@ DCOMP 204 Web Design · Limkokwing University of Creative Technology, Sierra Leo
 
 📞 +232 34 821518 · 💬 [WhatsApp](https://wa.me/23234821518) · ✉️ [fofanahalusine015@gmail.com](mailto:fofanahalusine015@gmail.com)
 
-## 18. FAQ
+## 18. Acknowledgements
+
+We sincerely thank our lecturer, **Mr Amadu Kamara (Amkam)**, for his guidance, patience and support throughout the DCOMP 204 Web Design 1 module. His clear teaching, practical examples and honest feedback gave us the skills and confidence to design and build FirstAid Salone from the first wireframe to the live website. Thank you, sir.
+
+We also thank **Limkokwing University of Creative Technology, Sierra Leone**, and our classmates for their ideas and for testing the site on their phones.
+
+## 19. FAQ
 
 **Do I need to download or install anything?**
 No. FirstAid Salone is a normal website. Open the link once with internet, and your browser keeps a copy so it also works offline.
@@ -362,7 +385,7 @@ The site uses the phone's built-in voice, which reads Krio with an English accen
 **Does the site collect my information?**
 No. There are no accounts and no tracking. Your language, dark mode and kit list are saved only on your own device.
 
-## 19. Changelog
+## 20. Changelog
 
 | Version | Changes |
 |---|---|
@@ -373,7 +396,7 @@ No. There are no accounts and no tracking. Your language, dark mode and kit list
 | 1.4 | Full SEO (Open Graph, structured data, sitemap) and the link and button audit |
 | 1.5 | Separate About and Contact pages, live map, FAQ, Privacy Policy, Terms & Conditions, pictures for the kit and hospitals, moving emergency-numbers strip, one images folder |
 
-## 20. License
+## 21. License
 
 The code is released under the **MIT License**: you may use and adapt it with credit. The first-aid content is for education only. Photos belong to their photographers, and the illustrations and logo © 2026 FirstAid Salone.
 
